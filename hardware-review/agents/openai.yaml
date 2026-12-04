@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hardware Review"
+  short_description: "Review schematics, PCB layouts and EMC with a technical BOM"
+  default_prompt: "用 $hardware-review 审查这个工程的原理图、PCB 和 EMC，并交付技术 BOM 与黑体 Word 报告。"

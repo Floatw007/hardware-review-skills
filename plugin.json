@@ -1,0 +1,15 @@
+{
+  "name": "hardware-review-skills",
+  "version": "1.0.0",
+  "description": "End-to-end hardware engineering review skill suite for JLCEDA/EasyEDA Pro (.epro2/.epro) and KiCad projects: offline native extraction, KiCad auto-sanitization, technical BOM & rail stress auditing, 3D board-to-board stacking verification, functional chain margin calculation, EMC screening, and publication-grade Word (.docx) report generation.",
+  "author": "Float",
+  "skills": [
+    "hardware-review",
+    "lceda-hardware-review",
+    "lceda-to-kicad",
+    "pcb-emc-review",
+    "kicad",
+    "emc",
+    "documents"
+  ]
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "LCEDA Hardware Review"
+  short_description: "Automate read-only schematic and BLDC PCB reviews"
+  default_prompt: "Use $lceda-hardware-review to review my EasyEDA Pro schematic and BLDC PCB without modifying the design."
+
+policy:
+  allow_implicit_invocation: true

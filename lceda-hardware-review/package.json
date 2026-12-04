@@ -1,0 +1,18 @@
+{
+  "name": "lceda-hardware-review",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only EasyEDA Pro schematic and BLDC PCB review toolkit",
+  "scripts": {
+    "test": "node --test",
+    "check:schematic": "node src/check-schematic.mjs",
+    "check:pcb": "node src/check-bldc-layout.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "yaml": "^2.8.1"
+  }
+}

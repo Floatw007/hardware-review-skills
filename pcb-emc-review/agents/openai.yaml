@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB and EMC Review"
+  short_description: "Review PCB layout and EMC with component evidence"
+  default_prompt: "用 $pcb-emc-review 联合审核这块 PCB 和 EMC，使用已有技术 BOM 并补查缺项。"

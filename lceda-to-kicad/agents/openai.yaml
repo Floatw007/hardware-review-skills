@@ -1,0 +1,4 @@
+interface:
+  display_name: "嘉立创 EDA 导入 KiCad"
+  short_description: "导入嘉立创专业版工程并核对 KiCad 原理图、PCB 和工程库"
+  default_prompt: "用 $lceda-to-kicad 导入这份嘉立创工程，并核对我指定的板卡。"

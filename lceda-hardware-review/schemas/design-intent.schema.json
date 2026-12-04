@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.example/schemas/lceda-design-intent.schema.json",
+  "title": "LCEDA hardware design intent",
+  "type": "object",
+  "required": ["schema_version", "project", "components", "schematic", "pcb"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "project": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "revision": { "type": ["string", "number"] },
+        "owner": { "type": "string" },
+        "notes": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "electrical": {
+      "type": "object",
+      "properties": {
+        "rails": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["net"],
+            "properties": {
+              "net": { "type": "string", "minLength": 1 },
+              "aliases": { "type": "array", "items": { "type": "string" } },
+              "nominal_v": { "type": ["number", "null"] },
+              "minimum_v": { "type": ["number", "null"] },
+              "maximum_v": { "type": ["number", "null"] },
+              "transient_maximum_v": { "type": ["number", "null"] },
+              "continuous_a": { "type": ["number", "null"] },
+              "peak_a": { "type": ["number", "null"] },
+              "role": { "type": "string" }
+            },
+            "additionalProperties": true
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "board": { "type": "object" },
+    "components": {
+      "type": "object",
+      "required": ["roles"],
+      "properties": {
+        "roles": { "type": "object" },
+        "fixed_designators": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": true
+    },
+    "net_classes": { "type": "object" },
+    "schematic": {
+      "type": "object",
+      "properties": {
+        "required_component_fields": { "type": "object" },
+        "assertions": { "type": "array", "items": { "$ref": "#/$defs/rule" } }
+      },
+      "additionalProperties": true
+    },
+    "pcb": {
+      "type": "object",
+      "properties": {
+        "placement_rules": { "type": "array", "items": { "$ref": "#/$defs/rule" } },
+        "net_rules": { "type": "array", "items": { "$ref": "#/$defs/rule" } },
+        "separation_rules": { "type": "array", "items": { "$ref": "#/$defs/rule" } },
+        "symmetry_rules": { "type": "array", "items": { "$ref": "#/$defs/rule" } }
+      },
+      "additionalProperties": true
+    },
+    "review_policy": { "type": "object" },
+    "waivers": { "type": "array" }
+  },
+  "$defs": {
+    "rule": {
+      "type": "object",
+      "required": ["id"],
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "enabled": { "type": "boolean" },
+        "type": { "type": "string" },
+        "severity": { "enum": ["critical", "error", "warning", "info"] },
+        "rationale": { "type": "string" },
+        "note": { "type": "string" }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}
