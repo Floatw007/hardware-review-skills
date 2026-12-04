@@ -34,7 +34,7 @@
 将本仓库克隆到您的 Agent 技能或插件目录（支持 Antigravity / Codex / Claude Code）：
 
 ```bash
-git clone https://github.com/<your-username>/hardware-review-skills.git
+git clone https://github.com/Floatw007/hardware-review-skills.git
 ```
 
 - **Antigravity**：放入 `~/.gemini/config/plugins/hardware-review-skills/` 或项目 `.agents/skills/` 目录即可自动发现。

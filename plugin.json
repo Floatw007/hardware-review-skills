@@ -3,7 +3,8 @@
   "displayName": "硬件审查工作流 (Hardware Review)",
   "version": "1.0.0",
   "description": "面向嘉立创 EDA 专业版（.epro2/.epro）与 KiCad 工程的端到端自动化硬件审查套件：离线真值提取、KiCad 自动净化、技术 BOM 与电源轨应力核查、双板 3D 叠放校验、关键功能链裕量核算、EMC 筛查及美化版 Word（.docx）报告生成。",
-  "author": "Float",
+  "author": "Floatw007",
+  "repository": "https://github.com/Floatw007/hardware-review-skills",
   "suggestedPrompts": [
     "使用 hardware-review 完整评审这个 .epro2 工程，输出技术 BOM、功能链裕量核算和美化版 Word 报告",
     "把这份嘉立创 .epro2 工程离线提取真值并自动净化为可过 DRC/网表一致性的 KiCad 工程",
